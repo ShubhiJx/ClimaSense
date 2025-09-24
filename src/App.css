@@ -1,0 +1,137 @@
+/* 🌤 App container */
+.app {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+  width: 360px;
+  margin: auto;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+.app:hover {
+  transform: scale(1.02);
+}
+
+/* 🌟 Title */
+.title {
+  margin-bottom: 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #2a2a2a;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+  letter-spacing: 0.5px;
+}
+
+/* 🔍 Search box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 12px;
+  width: 190px;
+  border: 2px solid #66a6ff;
+  border-radius: 12px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #4a8ef7;
+  box-shadow: 0 0 8px rgba(74,142,247,0.5);
+}
+
+.search-box button {
+  background: linear-gradient(135deg, #66a6ff, #4a8ef7);
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.search-box button:hover {
+  background: linear-gradient(135deg, #4a8ef7, #2f6be7);
+  transform: translateY(-2px);
+}
+
+/* 📦 Weather card */
+.card {
+  margin-top: 15px;
+  padding: 25px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+  animation: fadeIn 0.6s ease-in-out;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #222;
+}
+
+.card p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+/* ☁ Weather icon */
+.card img {
+  margin: 10px 0;
+  width: 75px;
+  height: 75px;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* ❌ Error message */
+.error {
+  color: #ff3b3b;
+  margin-top: 12px;
+  font-weight: bold;
+  animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 420px) {
+  .app {
+    width: 90%;
+    padding: 25px;
+  }
+  
+  .search-box input {
+    width: 140px;
+  }
+}
